@@ -4,7 +4,7 @@ Step 7 changed line 3
 First file line 4
 First file line 5
 First file line 6
-First file line 7
-First file line 8
+Step 8 changed line 7
+Step 8 changed line 8
 First file line 9
 First file line 10
