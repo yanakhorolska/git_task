@@ -1,8 +1,8 @@
 ]633;E;for i in {1..10}\x3b do echo "First file line $i"\x3b done > firstFile.txt;c8d0c204-3b58-4aad-a99d-d6aa23fff589]633;CFirst file line 1
 Step 7 changed line 2
 Step 7 changed line 3
-First file line 4
-First file line 5
+Folder2 changed line 4
+Folder2 changed line 5
 First file line 6
 Step 8 changed line 7
 Step 8 changed line 8
