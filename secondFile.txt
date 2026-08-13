@@ -1,7 +1,9 @@
-]633;E;for i in {1..10}\x3b do echo "Second file line $i"\x3b done > secondFile.txt;c8d0c204-3b58-4aad-a99d-d6aa23fff589]633;CSecond file line 1
+]633;E;for i in {1..10}\x3b do echo "Second file line $i"\x3b done > secondFile.txt;c8d0c204-3b58-4aad-a99d-d6aa23fff589 ]633;C Second file line 1
 Second file line 2
 git_1 changed line 3
 git_1 changed line 4
+git_2 changed line 3
+git_2 changed line 4
 Second file line 5
 Second file line 6
 Second file line 7
